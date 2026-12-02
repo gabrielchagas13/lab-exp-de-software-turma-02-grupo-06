@@ -13,7 +13,7 @@ Avaliamos o sistema por três caminhos combinados: **qualidade do produto** (ace
 ## 2. Perguntas e hipóteses
 | RQ | Pergunta | Hipótese | Resultado |
 |---|---|---|---|
-| RQ1 | É acessível? | H1: toda tela do fluxo tem ≥ 1 violação WCAG A/AA | **Confirmada pelo teste automático** nas 3 telas da DV; teste manual pendente |
+| RQ1 | É acessível? | H1: toda tela do fluxo tem ≥ 1 violação WCAG A/AA | **Confirmada pelo axe-core** nas 3 telas da DV; pelo teclado, a tarefa é possível |
 | RQ2 | É rápido no celular? | H2: LCP celular > LCP computador | **Confirmada** (p < 0,001, δ de Cliff = 1,0) |
 | RQ3 | É seguro? | H3: faltam CSP/HSTS e há bibliotecas JS com CVE | **Confirmada** |
 | RQ4 | Que demanda atende? | H4: queda na pandemia e sazonalidade < 10% | **Confirmada** (−32% e ±5%) |
@@ -26,7 +26,7 @@ Avaliamos o sistema por três caminhos combinados: **qualidade do produto** (ace
 - Lighthouse 13.6.0 em versão fixa, com 5 rodadas por tela em 3 perfis: celular com 4G simulado (RTT 150 ms, 1,6 Mbps, CPU 4×), celular com 3G (RTT 300 ms, 700 kbps) e computador. Ao todo, 75 execuções, sem nenhuma falha (`coleta/validar.py`).
 - Coleta passiva de segurança (`coleta/seguranca.py`): cabeçalhos HTTP, versões de TLS aceitas e banners de versão das bibliotecas JS comparados com uma tabela de CVEs públicas.
 - Série mensal de furtos da SEJUSP de 2012 a 2026, com download manual porque o portal bloqueia robôs.
-- Checklist manual de teclado e VoiceOver: 4 telas × 14 critérios WCAG 2.1 (`data/acessibilidade/checklist.csv`).
+- Verificação automática de teclado e zoom com Playwright (`coleta/teclado.py`): 6 critérios WCAG 2.1 (2.1.1, 2.1.2, 2.4.1, 2.4.3, 2.4.7, 1.4.4) × 4 telas, registrados em `data/acessibilidade/checklist.csv`. O teste com leitor de tela (VoiceOver) ficou fora do escopo final.
 
 **Análise:** mediana e IQR; Wilcoxon pareado unilateral por (tela, rodada); tamanho do efeito pelo r e pelo delta de Cliff; contagem de telas na direção da hipótese; cenários de impacto com análise de sensibilidade.
 
@@ -37,7 +37,8 @@ Avaliamos o sistema por três caminhos combinados: **qualidade do produto** (ace
 ### RQ1: acessibilidade
 - Nota de acessibilidade do Lighthouse: **77 a 80 nas telas da Delegacia Virtual**, contra 92 a 96 nas páginas do mg.gov.br.
 - Violações automáticas presentes em todas as telas da DV: `color-contrast`, `html-has-lang` (página sem idioma, então o leitor de tela pode usar a pronúncia errada), `image-alt`, `link-name` e `tabindex`.
-- **H1 confirmada pelo teste automático.** O axe-core detecta só uma parte dos problemas; o teste manual com teclado e VoiceOver vai responder à M3 (se dá para concluir a tarefa só com o teclado).
+- **Teclado e zoom (M3):** nas 3 telas da DV, todos os controles recebem foco por Tab, o foco não fica preso, há landmark `<main>`, o foco é visível e não há rolagem horizontal a 200%. **Dá para chegar à identificação só com o teclado.** No mg.gov.br, 4 links do rodapé (Aspectos legais, Política de Privacidade, Mapa do Site, prodemge) têm `tabindex=-1` e ficam fora do Tab: falha no 2.1.1. Nas telas da DV, depois do rodapé o foco volta ao `<main>` e ao logo no topo, uma ordem estranha, mas dentro do limite que fixamos (até 2 saltos para cima).
+- **H1 confirmada pelo axe-core** (as 5 violações acima em todas as telas da DV). Os critérios de teclado, por outro lado, passam na DV. As barreiras da DV são para quem usa leitor de tela (idioma, alt, nome de link), não para quem navega só pelo teclado.
 
 ### RQ2: desempenho
 | Comparação | Mediana A | Mediana B | Razão | Wilcoxon | δ de Cliff | Telas na direção |
@@ -95,7 +96,7 @@ As CVEs são de XSS (por exemplo, CVE-2020-11022/11023 no jQuery < 3.5 e CVE-202
 - **Entidades e atributos:** o produto é o sistema em produção. Os atributos são externos (LCP, acessibilidade, segurança). As medidas são diretas (LCP, peso, CVEs) ou derivadas (M13: horas de espera = registros × telas × LCP).
 - **Escalas:** as notas do Lighthouse são ordinais, então usamos mediana, IQR e testes não paramétricos. LCP, peso e contagens são de razão, então a razão entre medianas é permitida.
 - **ISO/IEC 25010:** avaliamos acessibilidade (usabilidade), eficiência de desempenho e segurança.
-- **Armadilhas de medição:** a nota do Lighthouse pode ser "jogada" (Goodhart/Campbell). Um site pode subir a nota sem ficar utilizável, por isso olhamos as violações concretas e não só a nota. Também evitamos a falácia de McNamara: o que não foi medido (o teste manual com leitor de tela e o uso real pela LAI) aparece como limitação, e não como ausência de problema.
+- **Armadilhas de medição:** a nota do Lighthouse pode ser "jogada" (Goodhart/Campbell). Um site pode subir a nota sem ficar utilizável, por isso olhamos as violações concretas e não só a nota. Também evitamos a falácia de McNamara: o que não foi medido (o teste com leitor de tela e o uso real pela LAI) aparece como limitação, e não como ausência de problema.
 - **Planejamento, análise e validade:** hipóteses H1 a H4, design pareado por tela, Wilcoxon unilateral, δ de Cliff e r, correção de Holm, 7 categorias e ameaças dos 4 tipos.
 
 **Reaproveitado dos labs anteriores**
@@ -115,13 +116,13 @@ As CVEs são de XSS (por exemplo, CVE-2020-11022/11023 no jQuery < 3.5 e CVE-202
 As ameaças completas, com as mitigações, estão em `docs/proposta_s01.md` §6. As principais:
 - **Conclusão:** as 5 rodadas da mesma tela não são independentes. Por isso reportamos também 5/5 telas na direção da hipótese.
 - **Interna:** o throttling simulado iguala a rede, mas o servidor pode ter variado. Todas as rodadas foram em 25/11/2026.
-- **Construto:** LCP não é igual à experiência completa; a nota do axe é parcial; a segurança foi avaliada só de forma passiva; SEJUSP não é o mesmo que uso da DV.
+- **Construto:** LCP não é igual à experiência completa; a nota do axe é parcial e a verificação de teclado é automática (heurísticas: comparar o estilo com e sem foco, até 2 saltos de ordem), sem leitor de tela; a segurança foi avaliada só de forma passiva; SEJUSP não é o mesmo que uso da DV.
 - **Externa:** só as telas públicas (até a identificação), só MG, uma janela curta e aparelho emulado (moto G Power).
-- **O que não é possível afirmar:** que a DV é inacessível para todo usuário de leitor de tela (o teste automático é parcial); que alguém explorou as CVEs; quanto tempo os cidadãos realmente esperam (a fração de acessos pelo celular e a rede deles são desconhecidas, por isso usamos cenários); que o resultado vale para outras delegacias virtuais ou para o formulário depois da identificação; qual é a disponibilidade de longo prazo do sistema.
-- **Limitações não resolvidas:** o teste manual de acessibilidade e a resposta da LAI estão pendentes; a fração de acessos pelo celular é desconhecida (por isso usamos cenários); a taxa de deficiência visual é nacional, aplicada a MG.
+- **O que não é possível afirmar:** que a DV é inacessível para todo usuário de leitor de tela (as violações do axe indicam barreiras, mas não houve teste com VoiceOver); que alguém explorou as CVEs; quanto tempo os cidadãos realmente esperam (a fração de acessos pelo celular e a rede deles são desconhecidas, por isso usamos cenários); que o resultado vale para outras delegacias virtuais ou para o formulário depois da identificação; qual é a disponibilidade de longo prazo do sistema.
+- **Limitações não resolvidas:** o teste com leitor de tela não foi feito e a resposta da LAI está pendente; a fração de acessos pelo celular é desconhecida (por isso usamos cenários); a taxa de deficiência visual é nacional, aplicada a MG.
 
 ## 9. Conclusão
-A Delegacia Virtual **carrega rápido, mas não é acessível nem está atualizada em segurança**. As telas dela ficam perto de 2 s no celular 4G. O caminho até ela, pelo portal mg.gov.br, é o trecho lento, passando de 6 s no 4G e de 10 s no 3G. Todas as telas da DV têm barreiras WCAG que afetam diretamente quem usa leitor de tela, e o sistema carrega bibliotecas JS com 10 CVEs públicas, sem CSP e aceitando TLS 1.0. Pelo volume de uso, cerca de 225 mil registros por ano e cerca de 800 mil potenciais usuários com deficiência visual em MG, essas correções baratas têm alto retorno.
+A Delegacia Virtual **carrega rápido, mas não é acessível nem está atualizada em segurança**. As telas dela ficam perto de 2 s no celular 4G. O caminho até ela, pelo portal mg.gov.br, é o trecho lento, passando de 6 s no 4G e de 10 s no 3G. Dá para chegar à identificação só com o teclado, mas todas as telas da DV têm barreiras WCAG que afetam diretamente quem usa leitor de tela, e o sistema carrega bibliotecas JS com 10 CVEs públicas, sem CSP e aceitando TLS 1.0. Pelo volume de uso, cerca de 225 mil registros por ano e cerca de 800 mil potenciais usuários com deficiência visual em MG, essas correções baratas têm alto retorno.
 
 ## Fontes
 - Tribuna de Minas (30/04/2021): 1,5 mi de boletins e 205,8 mil em jan–nov/2020.

@@ -1,0 +1,757 @@
+{
+ "mg_servico_perda_doc": {
+  "interativos": 54,
+  "focados": 50,
+  "tabs": 51,
+  "voltou_inicio": true,
+  "saltos_para_cima": 2,
+  "amostra_foco": 10,
+  "sem_indicador_foco": 0,
+  "landmark_main": true,
+  "link_pular": true,
+  "rolagem_horizontal_200": false,
+  "nao_alcancados": [
+   "a tabindex=-1 \"Aspectos legais e responsabili\"",
+   "a tabindex=-1 \"Política de Privacidade\"",
+   "a tabindex=-1 \"Mapa do Site\"",
+   "a tabindex=-1 \"prodemge.gov.br\""
+  ],
+  "sequencia": [
+   {
+    "id": "0",
+    "tag": "A",
+    "y": 2,
+    "texto": "Ir para o conteúdo principal"
+   },
+   {
+    "id": "1",
+    "tag": "A",
+    "y": 0,
+    "texto": "Acessibilidade"
+   },
+   {
+    "id": "2",
+    "tag": "A",
+    "y": 0,
+    "texto": "1 Ir para o Conteúdo"
+   },
+   {
+    "id": "3",
+    "tag": "A",
+    "y": 0,
+    "texto": "2 Ir para o menu"
+   },
+   {
+    "id": "4",
+    "tag": "A",
+    "y": 0,
+    "texto": "3 Ir para a busca"
+   },
+   {
+    "id": "5",
+    "tag": "A",
+    "y": 0,
+    "texto": "4 Ir para o rodapé"
+   },
+   {
+    "id": "6",
+    "tag": "A",
+    "y": 0,
+    "texto": "5 Fale conosco"
+   },
+   {
+    "id": "7",
+    "tag": "BUTTON",
+    "y": 1.09375,
+    "texto": "Switch to high visibility theme"
+   },
+   {
+    "id": "8",
+    "tag": "A",
+    "y": 13.09375,
+    "texto": "-A"
+   },
+   {
+    "id": "9",
+    "tag": "A",
+    "y": 10.09375,
+    "texto": "A"
+   },
+   {
+    "id": "10",
+    "tag": "A",
+    "y": 7.09375,
+    "texto": "+A"
+   },
+   {
+    "id": "11",
+    "tag": "A",
+    "y": 43.6875,
+    "texto": ""
+   },
+   {
+    "id": "12",
+    "tag": "A",
+    "y": 42.1875,
+    "texto": "Simplifique"
+   },
+   {
+    "id": "13",
+    "tag": "A",
+    "y": 42.1875,
+    "texto": "Órgãos do Governo"
+   },
+   {
+    "id": "14",
+    "tag": "A",
+    "y": 42.1875,
+    "texto": "Transparência"
+   },
+   {
+    "id": "15",
+    "tag": "A",
+    "y": 44.984375,
+    "texto": "Entrar\ncom gov.br"
+   },
+   {
+    "id": "16",
+    "tag": "A",
+    "y": 105.296875,
+    "texto": ""
+   },
+   {
+    "id": "17",
+    "tag": "INPUT",
+    "y": 114.6875,
+    "texto": "Pesquisar no site"
+   },
+   {
+    "id": "18",
+    "tag": "BUTTON",
+    "y": 114.6875,
+    "texto": "Aplicar"
+   },
+   {
+    "id": "19",
+    "tag": "A",
+    "y": 186.1875,
+    "texto": "Conheça Minas"
+   },
+   {
+    "id": "20",
+    "tag": "A",
+    "y": 186.1875,
+    "texto": "Governo"
+   },
+   {
+    "id": "21",
+    "tag": "A",
+    "y": 187.1875,
+    "texto": "Serviços"
+   },
+   {
+    "id": "22",
+    "tag": "A",
+    "y": 186.1875,
+    "texto": "Transparência"
+   },
+   {
+    "id": "23",
+    "tag": "A",
+    "y": 186.1875,
+    "texto": "Atendimento"
+   },
+   {
+    "id": "24",
+    "tag": "A",
+    "y": 257.1875,
+    "texto": "Página Inicial"
+   },
+   {
+    "id": "25",
+    "tag": "A",
+    "y": 257.1875,
+    "texto": "Serviços"
+   },
+   {
+    "id": "26",
+    "tag": "A",
+    "y": 406.1875,
+    "texto": "Solicitar este serviço"
+   },
+   {
+    "id": "27",
+    "tag": "A",
+    "y": 406.1875,
+    "texto": "Avaliar este serviço"
+   },
+   {
+    "id": "28",
+    "tag": "H3",
+    "y": 492.1875,
+    "texto": "O que é?"
+   },
+   {
+    "id": "29",
+    "tag": "A",
+    "y": 788.765625,
+    "texto": "Polícia Civil de Minas Gerais - PCMG"
+   },
+   {
+    "id": "30",
+    "tag": "A",
+    "y": 477.578125,
+    "texto": "Obter Carteira de Identidade Nacional"
+   },
+   {
+    "id": "31",
+    "tag": "A",
+    "y": 531.578125,
+    "texto": "Solicitar registro de ocorrência na Dele"
+   },
+   {
+    "id": "32",
+    "tag": "A",
+    "y": 585.578125,
+    "texto": "Obter o Atestado de Antecedentes Crimina"
+   },
+   {
+    "id": "33",
+    "tag": "A",
+    "y": 639.578125,
+    "texto": "Solicitar registro de ocorrência de acid"
+   },
+   {
+    "id": "34",
+    "tag": "A",
+    "y": 720.578125,
+    "texto": "Registrar ocorrência policial (Reds)"
+   },
+   {
+    "id": "35",
+    "tag": "A",
+    "y": 774.578125,
+    "texto": "Solicitar registro de ocorrência de este"
+   },
+   {
+    "id": "36",
+    "tag": "A",
+    "y": 856.578125,
+    "texto": "Ver mais"
+   },
+   {
+    "id": "37",
+    "tag": "A",
+    "y": 1308.875,
+    "texto": "Compartilhar no twitter"
+   },
+   {
+    "id": "38",
+    "tag": "A",
+    "y": 1308.875,
+    "texto": "Compartilhar no facebook"
+   },
+   {
+    "id": "39",
+    "tag": "A",
+    "y": 1308.875,
+    "texto": "Compartilhar no linkedin"
+   },
+   {
+    "id": "40",
+    "tag": "A",
+    "y": 1308.875,
+    "texto": "Compartilhar no whatsapp"
+   },
+   {
+    "id": "41",
+    "tag": "A",
+    "y": 1308.875,
+    "texto": "Compartilhar no print"
+   },
+   {
+    "id": "42",
+    "tag": "A",
+    "y": 1308.875,
+    "texto": "Compartilhar no mail"
+   },
+   {
+    "id": "43",
+    "tag": "A",
+    "y": 1337.984375,
+    "texto": "Fale Conosco"
+   },
+   {
+    "id": "48",
+    "tag": "A",
+    "y": 1479.234375,
+    "texto": ""
+   },
+   {
+    "id": "49",
+    "tag": "A",
+    "y": 1479.234375,
+    "texto": ""
+   },
+   {
+    "id": "50",
+    "tag": "A",
+    "y": 1479.234375,
+    "texto": ""
+   },
+   {
+    "id": "51",
+    "tag": "A",
+    "y": 1479.234375,
+    "texto": "Twitter Governo MG"
+   },
+   {
+    "id": "52",
+    "tag": "A",
+    "y": 864.75,
+    "texto": "Política de Privacidade"
+   },
+   {
+    "id": "53",
+    "tag": "BUTTON",
+    "y": 841.71875,
+    "texto": "Aceitar"
+   },
+   {
+    "id": null,
+    "tag": "DIV",
+    "y": 1559.53125,
+    "texto": ""
+   }
+  ]
+ },
+ "dv_inicio": {
+  "interativos": 29,
+  "focados": 29,
+  "tabs": 29,
+  "voltou_inicio": true,
+  "saltos_para_cima": 2,
+  "amostra_foco": 10,
+  "sem_indicador_foco": 0,
+  "landmark_main": true,
+  "link_pular": false,
+  "rolagem_horizontal_200": false,
+  "nao_alcancados": [],
+  "sequencia": [
+   {
+    "id": "13",
+    "tag": "A",
+    "y": 513.1875,
+    "texto": "Perda de documentos e objetos"
+   },
+   {
+    "id": "14",
+    "tag": "A",
+    "y": 609.1875,
+    "texto": "Desaparecimento de pessoa"
+   },
+   {
+    "id": "15",
+    "tag": "A",
+    "y": 609.1875,
+    "texto": "Localização de desaparecido"
+   },
+   {
+    "id": "16",
+    "tag": "A",
+    "y": 705.1875,
+    "texto": "Localização de desconhecido"
+   },
+   {
+    "id": "17",
+    "tag": "A",
+    "y": 705.1875,
+    "texto": "Dano"
+   },
+   {
+    "id": "18",
+    "tag": "A",
+    "y": 801.1875,
+    "texto": "Furto"
+   },
+   {
+    "id": "19",
+    "tag": "A",
+    "y": 801.1875,
+    "texto": "Ameaça"
+   },
+   {
+    "id": "20",
+    "tag": "A",
+    "y": 897.1875,
+    "texto": "Vias de Fato / Lesão Corporal"
+   },
+   {
+    "id": "21",
+    "tag": "A",
+    "y": 897.1875,
+    "texto": "Descumprimento de Medida Protetiva"
+   },
+   {
+    "id": "22",
+    "tag": "A",
+    "y": 1001.1875,
+    "texto": "Pichação"
+   },
+   {
+    "id": "23",
+    "tag": "A",
+    "y": 1001.1875,
+    "texto": "Estelionato"
+   },
+   {
+    "id": "24",
+    "tag": "A",
+    "y": 1227.1875,
+    "texto": "Acompanhar Solicitação"
+   },
+   {
+    "id": "25",
+    "tag": "A",
+    "y": 1416.6875,
+    "texto": "Aspectos legais e responsabilidade"
+   },
+   {
+    "id": "26",
+    "tag": "A",
+    "y": 1396.1875,
+    "texto": ""
+   },
+   {
+    "id": "27",
+    "tag": "A",
+    "y": 1396.1875,
+    "texto": ""
+   },
+   {
+    "id": "28",
+    "tag": "A",
+    "y": 1396.1875,
+    "texto": ""
+   },
+   {
+    "id": "9",
+    "tag": "MAIN",
+    "y": 141,
+    "texto": "Início\nSEJA BEM-VINDO AO SISTEMA DE DELE"
+   },
+   {
+    "id": "3",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "4",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "5",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "6",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "0",
+    "tag": "A",
+    "y": 13,
+    "texto": "DÚVIDAS FREQUENTES"
+   },
+   {
+    "id": "1",
+    "tag": "A",
+    "y": 13,
+    "texto": "FALE CONOSCO"
+   },
+   {
+    "id": "2",
+    "tag": "A",
+    "y": 13,
+    "texto": "ACESSIBILIDADE"
+   },
+   {
+    "id": "7",
+    "tag": "A",
+    "y": 78.21875,
+    "texto": ""
+   },
+   {
+    "id": "8",
+    "tag": "A",
+    "y": 78.21875,
+    "texto": ""
+   },
+   {
+    "id": "10",
+    "tag": "A",
+    "y": 311.1875,
+    "texto": "Manual BH"
+   },
+   {
+    "id": "11",
+    "tag": "A",
+    "y": 311.1875,
+    "texto": "Manual MG"
+   },
+   {
+    "id": "12",
+    "tag": "A",
+    "y": 513.1875,
+    "texto": "Sinistro de trânsito sem vítima"
+   }
+  ]
+ },
+ "dv_alerta_perda_doc": {
+  "interativos": 17,
+  "focados": 17,
+  "tabs": 17,
+  "voltou_inicio": true,
+  "saltos_para_cima": 2,
+  "amostra_foco": 10,
+  "sem_indicador_foco": 0,
+  "landmark_main": true,
+  "link_pular": false,
+  "rolagem_horizontal_200": false,
+  "nao_alcancados": [],
+  "sequencia": [
+   {
+    "id": "13",
+    "tag": "A",
+    "y": 639.09375,
+    "texto": "Aspectos legais e responsabilidade"
+   },
+   {
+    "id": "14",
+    "tag": "A",
+    "y": 618.59375,
+    "texto": ""
+   },
+   {
+    "id": "15",
+    "tag": "A",
+    "y": 618.59375,
+    "texto": ""
+   },
+   {
+    "id": "16",
+    "tag": "A",
+    "y": 618.59375,
+    "texto": ""
+   },
+   {
+    "id": "9",
+    "tag": "MAIN",
+    "y": 141,
+    "texto": "Início\nAlerta!\nAlerta!\n\nFique atento as "
+   },
+   {
+    "id": "3",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "4",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "5",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "6",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "0",
+    "tag": "A",
+    "y": 13,
+    "texto": "DÚVIDAS FREQUENTES"
+   },
+   {
+    "id": "1",
+    "tag": "A",
+    "y": 13,
+    "texto": "FALE CONOSCO"
+   },
+   {
+    "id": "2",
+    "tag": "A",
+    "y": 13,
+    "texto": "ACESSIBILIDADE"
+   },
+   {
+    "id": "7",
+    "tag": "A",
+    "y": 78.21875,
+    "texto": ""
+   },
+   {
+    "id": "8",
+    "tag": "A",
+    "y": 78.21875,
+    "texto": ""
+   },
+   {
+    "id": "10",
+    "tag": "A",
+    "y": 153,
+    "texto": "Início"
+   },
+   {
+    "id": "11",
+    "tag": "A",
+    "y": 448.59375,
+    "texto": "Voltar"
+   },
+   {
+    "id": "12",
+    "tag": "A",
+    "y": 448.59375,
+    "texto": "Estou ciente. Continuar"
+   }
+  ]
+ },
+ "dv_identificacao_perda_doc": {
+  "interativos": 18,
+  "focados": 18,
+  "tabs": 18,
+  "voltou_inicio": true,
+  "saltos_para_cima": 2,
+  "amostra_foco": 10,
+  "sem_indicador_foco": 0,
+  "landmark_main": true,
+  "link_pular": false,
+  "rolagem_horizontal_200": false,
+  "nao_alcancados": [],
+  "sequencia": [
+   {
+    "id": "12",
+    "tag": "INPUT",
+    "y": 567.09375,
+    "texto": "Voltar"
+   },
+   {
+    "id": "13",
+    "tag": "INPUT",
+    "y": 567.09375,
+    "texto": "Continuar"
+   },
+   {
+    "id": "14",
+    "tag": "A",
+    "y": 772.59375,
+    "texto": "Aspectos legais e responsabilidade"
+   },
+   {
+    "id": "15",
+    "tag": "A",
+    "y": 752.09375,
+    "texto": ""
+   },
+   {
+    "id": "16",
+    "tag": "A",
+    "y": 752.09375,
+    "texto": ""
+   },
+   {
+    "id": "17",
+    "tag": "A",
+    "y": 752.09375,
+    "texto": ""
+   },
+   {
+    "id": "9",
+    "tag": "MAIN",
+    "y": 141,
+    "texto": "Início\nIdentificação inicial\nSua sessão "
+   },
+   {
+    "id": "3",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "4",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "5",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "6",
+    "tag": "A",
+    "y": 14,
+    "texto": ""
+   },
+   {
+    "id": "0",
+    "tag": "A",
+    "y": 13,
+    "texto": "DÚVIDAS FREQUENTES"
+   },
+   {
+    "id": "1",
+    "tag": "A",
+    "y": 13,
+    "texto": "FALE CONOSCO"
+   },
+   {
+    "id": "2",
+    "tag": "A",
+    "y": 13,
+    "texto": "ACESSIBILIDADE"
+   },
+   {
+    "id": "7",
+    "tag": "A",
+    "y": 78.21875,
+    "texto": ""
+   },
+   {
+    "id": "8",
+    "tag": "A",
+    "y": 78.21875,
+    "texto": ""
+   },
+   {
+    "id": "10",
+    "tag": "A",
+    "y": 153,
+    "texto": "Início"
+   },
+   {
+    "id": "11",
+    "tag": "INPUT",
+    "y": 474.09375,
+    "texto": "brasileiro"
+   }
+  ]
+ }
+}

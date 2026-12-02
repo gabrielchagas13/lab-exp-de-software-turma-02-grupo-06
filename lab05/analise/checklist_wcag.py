@@ -39,6 +39,7 @@ def resumir(df: pd.DataFrame) -> dict:
         "completo": len(preenchido) == len(df),
         "falhas_por_tela": por_tela.to_dict(),
         "tarefa_so_teclado": teclado_ok if len(preenchido) else None,
+        "tarefa_so_teclado_dv": not falhas[falhas["tela"].str.startswith("dv_")]["criterio_wcag"].isin(CRITERIOS_TECLADO).any(),
         "h1_todas_telas_falham": bool(len(preenchido)) and (por_tela != "").all(),
     }
 

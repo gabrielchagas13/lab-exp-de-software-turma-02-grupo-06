@@ -9,6 +9,7 @@ if [[ "${1:-}" != "--sem-coleta" ]]; then
   $PY -m coleta.disponibilidade
   $PY -m coleta.seguranca
   $PY -m coleta.lighthouse
+  $PY -m coleta.teclado
 fi
 $PY -m coleta.validar
 $PY -m pytest -q

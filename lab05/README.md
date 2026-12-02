@@ -20,6 +20,7 @@ pytest -q
 ## Coleta
 ```bash
 python -m coleta.disponibilidade   # 1 GET por página, ≥ 1 s entre elas
+python -m coleta.teclado           # teclado e zoom (WCAG) nas 4 telas, preenche o checklist
 python -m coleta.lighthouse        # 5 rodadas × (mobile 4G, mobile 3G, desktop), Lighthouse 13.6.0 fixado
 python -m coleta.seguranca         # cabeçalhos HTTP, versões TLS, bibliotecas JS com CVE (só GET)
 python -m coleta.validar           # confere os dados coletados

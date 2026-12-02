@@ -1,57 +1,57 @@
 tela,criterio_wcag,nivel,descricao,ferramenta,resultado,observacao,avaliador,data
-mg_servico_perda_doc,2.1.1,A,Teclado: todo controle é alcançável e acionável só com Tab/Enter/Espaço,teclado,,,,
-mg_servico_perda_doc,2.1.2,A,Sem armadilha de teclado: dá para sair de todo componente (inclusive modais),teclado,,,,
-mg_servico_perda_doc,2.4.1,A,Pular blocos: há link 'pular para o conteúdo' ou landmarks,teclado,,,,
-mg_servico_perda_doc,2.4.3,A,Ordem do foco segue a ordem visual/lógica,teclado,,,,
-mg_servico_perda_doc,2.4.7,AA,Foco visível em todo elemento focado,teclado,,,,
-mg_servico_perda_doc,1.1.1,A,Imagens/ícones têm texto alternativo anunciado pelo VoiceOver,voiceover,,,,
-mg_servico_perda_doc,3.1.1,A,VoiceOver lê a página no idioma certo (pt-BR),voiceover,,,,
-mg_servico_perda_doc,1.3.1,A,"Títulos, listas e campos anunciados com a estrutura correta",voiceover,,,,
-mg_servico_perda_doc,2.4.4,A,Propósito de cada link claro pelo texto anunciado,voiceover,,,,
-mg_servico_perda_doc,3.3.2,A,Todo campo de formulário tem rótulo anunciado,voiceover,,,,
-mg_servico_perda_doc,4.1.2,A,"Botões/controles anunciam nome, papel e estado",voiceover,,,,
-mg_servico_perda_doc,1.4.3,AA,Contraste do texto suficiente (conferir com o resultado do axe),voiceover,,,,
-mg_servico_perda_doc,1.4.4,AA,Zoom de 200% sem perda de conteúdo ou função,zoom,,,,
-mg_servico_perda_doc,2.2.1,A,Aviso de fim de sessão pode ser estendido pelo teclado/leitor de tela,voiceover,,,,
-dv_inicio,2.1.1,A,Teclado: todo controle é alcançável e acionável só com Tab/Enter/Espaço,teclado,,,,
-dv_inicio,2.1.2,A,Sem armadilha de teclado: dá para sair de todo componente (inclusive modais),teclado,,,,
-dv_inicio,2.4.1,A,Pular blocos: há link 'pular para o conteúdo' ou landmarks,teclado,,,,
-dv_inicio,2.4.3,A,Ordem do foco segue a ordem visual/lógica,teclado,,,,
-dv_inicio,2.4.7,AA,Foco visível em todo elemento focado,teclado,,,,
-dv_inicio,1.1.1,A,Imagens/ícones têm texto alternativo anunciado pelo VoiceOver,voiceover,,,,
-dv_inicio,3.1.1,A,VoiceOver lê a página no idioma certo (pt-BR),voiceover,,,,
-dv_inicio,1.3.1,A,"Títulos, listas e campos anunciados com a estrutura correta",voiceover,,,,
-dv_inicio,2.4.4,A,Propósito de cada link claro pelo texto anunciado,voiceover,,,,
-dv_inicio,3.3.2,A,Todo campo de formulário tem rótulo anunciado,voiceover,,,,
-dv_inicio,4.1.2,A,"Botões/controles anunciam nome, papel e estado",voiceover,,,,
-dv_inicio,1.4.3,AA,Contraste do texto suficiente (conferir com o resultado do axe),voiceover,,,,
-dv_inicio,1.4.4,AA,Zoom de 200% sem perda de conteúdo ou função,zoom,,,,
-dv_inicio,2.2.1,A,Aviso de fim de sessão pode ser estendido pelo teclado/leitor de tela,voiceover,,,,
-dv_alerta_perda_doc,2.1.1,A,Teclado: todo controle é alcançável e acionável só com Tab/Enter/Espaço,teclado,,,,
-dv_alerta_perda_doc,2.1.2,A,Sem armadilha de teclado: dá para sair de todo componente (inclusive modais),teclado,,,,
-dv_alerta_perda_doc,2.4.1,A,Pular blocos: há link 'pular para o conteúdo' ou landmarks,teclado,,,,
-dv_alerta_perda_doc,2.4.3,A,Ordem do foco segue a ordem visual/lógica,teclado,,,,
-dv_alerta_perda_doc,2.4.7,AA,Foco visível em todo elemento focado,teclado,,,,
-dv_alerta_perda_doc,1.1.1,A,Imagens/ícones têm texto alternativo anunciado pelo VoiceOver,voiceover,,,,
-dv_alerta_perda_doc,3.1.1,A,VoiceOver lê a página no idioma certo (pt-BR),voiceover,,,,
-dv_alerta_perda_doc,1.3.1,A,"Títulos, listas e campos anunciados com a estrutura correta",voiceover,,,,
-dv_alerta_perda_doc,2.4.4,A,Propósito de cada link claro pelo texto anunciado,voiceover,,,,
-dv_alerta_perda_doc,3.3.2,A,Todo campo de formulário tem rótulo anunciado,voiceover,,,,
-dv_alerta_perda_doc,4.1.2,A,"Botões/controles anunciam nome, papel e estado",voiceover,,,,
-dv_alerta_perda_doc,1.4.3,AA,Contraste do texto suficiente (conferir com o resultado do axe),voiceover,,,,
-dv_alerta_perda_doc,1.4.4,AA,Zoom de 200% sem perda de conteúdo ou função,zoom,,,,
-dv_alerta_perda_doc,2.2.1,A,Aviso de fim de sessão pode ser estendido pelo teclado/leitor de tela,voiceover,,,,
-dv_identificacao_perda_doc,2.1.1,A,Teclado: todo controle é alcançável e acionável só com Tab/Enter/Espaço,teclado,,,,
-dv_identificacao_perda_doc,2.1.2,A,Sem armadilha de teclado: dá para sair de todo componente (inclusive modais),teclado,,,,
-dv_identificacao_perda_doc,2.4.1,A,Pular blocos: há link 'pular para o conteúdo' ou landmarks,teclado,,,,
-dv_identificacao_perda_doc,2.4.3,A,Ordem do foco segue a ordem visual/lógica,teclado,,,,
-dv_identificacao_perda_doc,2.4.7,AA,Foco visível em todo elemento focado,teclado,,,,
-dv_identificacao_perda_doc,1.1.1,A,Imagens/ícones têm texto alternativo anunciado pelo VoiceOver,voiceover,,,,
-dv_identificacao_perda_doc,3.1.1,A,VoiceOver lê a página no idioma certo (pt-BR),voiceover,,,,
-dv_identificacao_perda_doc,1.3.1,A,"Títulos, listas e campos anunciados com a estrutura correta",voiceover,,,,
-dv_identificacao_perda_doc,2.4.4,A,Propósito de cada link claro pelo texto anunciado,voiceover,,,,
-dv_identificacao_perda_doc,3.3.2,A,Todo campo de formulário tem rótulo anunciado,voiceover,,,,
-dv_identificacao_perda_doc,4.1.2,A,"Botões/controles anunciam nome, papel e estado",voiceover,,,,
-dv_identificacao_perda_doc,1.4.3,AA,Contraste do texto suficiente (conferir com o resultado do axe),voiceover,,,,
-dv_identificacao_perda_doc,1.4.4,AA,Zoom de 200% sem perda de conteúdo ou função,zoom,,,,
-dv_identificacao_perda_doc,2.2.1,A,Aviso de fim de sessão pode ser estendido pelo teclado/leitor de tela,voiceover,,,,
+mg_servico_perda_doc,2.1.1,A,Teclado: todo controle é alcançável e acionável só com Tab/Enter/Espaço,teclado,falha,"50/54 controles visíveis recebem foco por Tab; fora do Tab: a tabindex=-1 ""Aspectos legais e responsabili"", a tabindex=-1 ""Política de Privacidade"", a tabindex=-1 ""Mapa do Site"", a tabindex=-1 ""prodemge.gov.br""",coleta/teclado.py (automático),2026-12-02
+mg_servico_perda_doc,2.1.2,A,Sem armadilha de teclado: dá para sair de todo componente (inclusive modais),teclado,passa,foco percorre a página e sai,coleta/teclado.py (automático),2026-12-02
+mg_servico_perda_doc,2.4.1,A,Pular blocos: há link 'pular para o conteúdo' ou landmarks,teclado,passa,link 'pular': sim; <main>: sim,coleta/teclado.py (automático),2026-12-02
+mg_servico_perda_doc,2.4.3,A,Ordem do foco segue a ordem visual/lógica,teclado,passa,2 saltos do foco para cima (> 100 px),coleta/teclado.py (automático),2026-12-02
+mg_servico_perda_doc,2.4.7,AA,Foco visível em todo elemento focado,teclado,passa,0/10 elementos sem mudança visual ao receber foco,coleta/teclado.py (automático),2026-12-02
+mg_servico_perda_doc,1.1.1,A,Imagens/ícones têm texto alternativo anunciado pelo VoiceOver,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+mg_servico_perda_doc,3.1.1,A,VoiceOver lê a página no idioma certo (pt-BR),voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+mg_servico_perda_doc,1.3.1,A,"Títulos, listas e campos anunciados com a estrutura correta",voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+mg_servico_perda_doc,2.4.4,A,Propósito de cada link claro pelo texto anunciado,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+mg_servico_perda_doc,3.3.2,A,Todo campo de formulário tem rótulo anunciado,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+mg_servico_perda_doc,4.1.2,A,"Botões/controles anunciam nome, papel e estado",voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+mg_servico_perda_doc,1.4.3,AA,Contraste do texto suficiente (conferir com o resultado do axe),voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+mg_servico_perda_doc,1.4.4,AA,Zoom de 200% sem perda de conteúdo ou função,zoom,passa,sem rolagem horizontal a 200%,coleta/teclado.py (automático),2026-12-02
+mg_servico_perda_doc,2.2.1,A,Aviso de fim de sessão pode ser estendido pelo teclado/leitor de tela,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_inicio,2.1.1,A,Teclado: todo controle é alcançável e acionável só com Tab/Enter/Espaço,teclado,passa,29/29 controles visíveis recebem foco por Tab,coleta/teclado.py (automático),2026-12-02
+dv_inicio,2.1.2,A,Sem armadilha de teclado: dá para sair de todo componente (inclusive modais),teclado,passa,foco percorre a página e sai,coleta/teclado.py (automático),2026-12-02
+dv_inicio,2.4.1,A,Pular blocos: há link 'pular para o conteúdo' ou landmarks,teclado,passa,link 'pular': não; <main>: sim,coleta/teclado.py (automático),2026-12-02
+dv_inicio,2.4.3,A,Ordem do foco segue a ordem visual/lógica,teclado,passa,2 saltos do foco para cima (> 100 px),coleta/teclado.py (automático),2026-12-02
+dv_inicio,2.4.7,AA,Foco visível em todo elemento focado,teclado,passa,0/10 elementos sem mudança visual ao receber foco,coleta/teclado.py (automático),2026-12-02
+dv_inicio,1.1.1,A,Imagens/ícones têm texto alternativo anunciado pelo VoiceOver,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_inicio,3.1.1,A,VoiceOver lê a página no idioma certo (pt-BR),voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_inicio,1.3.1,A,"Títulos, listas e campos anunciados com a estrutura correta",voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_inicio,2.4.4,A,Propósito de cada link claro pelo texto anunciado,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_inicio,3.3.2,A,Todo campo de formulário tem rótulo anunciado,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_inicio,4.1.2,A,"Botões/controles anunciam nome, papel e estado",voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_inicio,1.4.3,AA,Contraste do texto suficiente (conferir com o resultado do axe),voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_inicio,1.4.4,AA,Zoom de 200% sem perda de conteúdo ou função,zoom,passa,sem rolagem horizontal a 200%,coleta/teclado.py (automático),2026-12-02
+dv_inicio,2.2.1,A,Aviso de fim de sessão pode ser estendido pelo teclado/leitor de tela,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_alerta_perda_doc,2.1.1,A,Teclado: todo controle é alcançável e acionável só com Tab/Enter/Espaço,teclado,passa,17/17 controles visíveis recebem foco por Tab,coleta/teclado.py (automático),2026-12-02
+dv_alerta_perda_doc,2.1.2,A,Sem armadilha de teclado: dá para sair de todo componente (inclusive modais),teclado,passa,foco percorre a página e sai,coleta/teclado.py (automático),2026-12-02
+dv_alerta_perda_doc,2.4.1,A,Pular blocos: há link 'pular para o conteúdo' ou landmarks,teclado,passa,link 'pular': não; <main>: sim,coleta/teclado.py (automático),2026-12-02
+dv_alerta_perda_doc,2.4.3,A,Ordem do foco segue a ordem visual/lógica,teclado,passa,2 saltos do foco para cima (> 100 px),coleta/teclado.py (automático),2026-12-02
+dv_alerta_perda_doc,2.4.7,AA,Foco visível em todo elemento focado,teclado,passa,0/10 elementos sem mudança visual ao receber foco,coleta/teclado.py (automático),2026-12-02
+dv_alerta_perda_doc,1.1.1,A,Imagens/ícones têm texto alternativo anunciado pelo VoiceOver,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_alerta_perda_doc,3.1.1,A,VoiceOver lê a página no idioma certo (pt-BR),voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_alerta_perda_doc,1.3.1,A,"Títulos, listas e campos anunciados com a estrutura correta",voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_alerta_perda_doc,2.4.4,A,Propósito de cada link claro pelo texto anunciado,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_alerta_perda_doc,3.3.2,A,Todo campo de formulário tem rótulo anunciado,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_alerta_perda_doc,4.1.2,A,"Botões/controles anunciam nome, papel e estado",voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_alerta_perda_doc,1.4.3,AA,Contraste do texto suficiente (conferir com o resultado do axe),voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_alerta_perda_doc,1.4.4,AA,Zoom de 200% sem perda de conteúdo ou função,zoom,passa,sem rolagem horizontal a 200%,coleta/teclado.py (automático),2026-12-02
+dv_alerta_perda_doc,2.2.1,A,Aviso de fim de sessão pode ser estendido pelo teclado/leitor de tela,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_identificacao_perda_doc,2.1.1,A,Teclado: todo controle é alcançável e acionável só com Tab/Enter/Espaço,teclado,passa,18/18 controles visíveis recebem foco por Tab,coleta/teclado.py (automático),2026-12-02
+dv_identificacao_perda_doc,2.1.2,A,Sem armadilha de teclado: dá para sair de todo componente (inclusive modais),teclado,passa,foco percorre a página e sai,coleta/teclado.py (automático),2026-12-02
+dv_identificacao_perda_doc,2.4.1,A,Pular blocos: há link 'pular para o conteúdo' ou landmarks,teclado,passa,link 'pular': não; <main>: sim,coleta/teclado.py (automático),2026-12-02
+dv_identificacao_perda_doc,2.4.3,A,Ordem do foco segue a ordem visual/lógica,teclado,passa,2 saltos do foco para cima (> 100 px),coleta/teclado.py (automático),2026-12-02
+dv_identificacao_perda_doc,2.4.7,AA,Foco visível em todo elemento focado,teclado,passa,0/10 elementos sem mudança visual ao receber foco,coleta/teclado.py (automático),2026-12-02
+dv_identificacao_perda_doc,1.1.1,A,Imagens/ícones têm texto alternativo anunciado pelo VoiceOver,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_identificacao_perda_doc,3.1.1,A,VoiceOver lê a página no idioma certo (pt-BR),voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_identificacao_perda_doc,1.3.1,A,"Títulos, listas e campos anunciados com a estrutura correta",voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_identificacao_perda_doc,2.4.4,A,Propósito de cada link claro pelo texto anunciado,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_identificacao_perda_doc,3.3.2,A,Todo campo de formulário tem rótulo anunciado,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_identificacao_perda_doc,4.1.2,A,"Botões/controles anunciam nome, papel e estado",voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_identificacao_perda_doc,1.4.3,AA,Contraste do texto suficiente (conferir com o resultado do axe),voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,
+dv_identificacao_perda_doc,1.4.4,AA,Zoom de 200% sem perda de conteúdo ou função,zoom,passa,sem rolagem horizontal a 200%,coleta/teclado.py (automático),2026-12-02
+dv_identificacao_perda_doc,2.2.1,A,Aviso de fim de sessão pode ser estendido pelo teclado/leitor de tela,voiceover,nao_aplica,VoiceOver fora do escopo final (não avaliado),,

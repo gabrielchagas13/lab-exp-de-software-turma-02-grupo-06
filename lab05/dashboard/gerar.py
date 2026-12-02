@@ -96,7 +96,7 @@ def sec_software():
 
 def sec_perguntas():
     linhas = [
-        ["RQ1", "A Delegacia Virtual é acessível?", "Qualidade do produto", "Automático pronto; teste manual pendente"],
+        ["RQ1", "A Delegacia Virtual é acessível?", "Qualidade do produto", "H1 confirmada (axe); teclado sem bloqueio na DV"],
         ["RQ2", "O sistema é rápido no celular?", "Qualidade do produto", "H2 confirmada"],
         ["RQ3", "O sistema é seguro?", "Qualidade do produto", "H3 confirmada"],
         ["RQ4", "Qual demanda ele atende e como ela mudou?", "Dados de operação", "Série SEJUSP pronta; LAI aguardando"],
@@ -168,10 +168,12 @@ def sec_qualidade():
              "<details><summary>Tabela completa (medianas de 5 rodadas)</summary>"
              + tabela(["Tela", "Perfil", "LCP", "Perf.", "Acess.", "Peso", "LCP ≤ 2,5 s"], linhas) + "</details>")
     if ck["completo"]:
-        corpo += (f"<p><strong>Teste manual:</strong> tarefa só com teclado: {'sim' if ck['tarefa_so_teclado'] else 'não'}. "
-                  f"H1 {'confirmada' if ck['h1_todas_telas_falham'] else 'não confirmada'}.</p>")
+        corpo += ("<p><strong>Verificação de teclado e zoom (automática, Playwright):</strong> "
+                  f"tarefa só com teclado nas telas da DV: {'sim' if ck['tarefa_so_teclado_dv'] else 'não'}. "
+                  "Nas 3 telas da DV, os 6 critérios de teclado/zoom passam; no mg.gov.br, 4 links do rodapé têm "
+                  "<code>tabindex=-1</code> e ficam fora do Tab (2.1.1). VoiceOver não avaliado.</p>")
     else:
-        corpo += pendente(f"teste manual com teclado e VoiceOver (RQ1): {ck['progresso']} itens preenchidos", "Gabriel")
+        corpo += pendente(f"verificação de teclado (RQ1), rode python -m coleta.teclado: {ck['progresso']} itens preenchidos", "Gabriel")
     return secao("03", "qualidade", "Qualidade do produto (RQ1 e RQ2)", corpo)
 
 

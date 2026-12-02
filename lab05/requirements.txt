@@ -4,3 +4,4 @@ scipy
 plotly
 requests
 pytest
+playwright>=1.40
