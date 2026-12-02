@@ -5,3 +5,7 @@ __pycache__/
 .pytest_cache/
 .venv/
 lab05/data/lighthouse/raw/
+
+# sobras locais
+*.local-backup.*
+lab02/Template_Relatorio_Laboratorio.docx
