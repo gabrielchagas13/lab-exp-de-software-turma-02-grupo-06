@@ -88,7 +88,7 @@ def sec_software():
     ]) + "</div>"
     corpo += tabela(["Critério", "Evidência"], [
         ["Real", "Sistema oficial da PCMG em delegaciavirtual.sids.mg.gov.br, listado no portal mg.gov.br"],
-        ["Em operação", "Respondeu HTTP 200 no piloto de 17/11/2026; o registro online vale como o presencial"],
+        ["Em operação", "8/8 checagens de disponibilidade com HTTP 200 no piloto de 17/11/2026 (sem falhas, então MTBF/MTTR não são estimáveis); o registro online vale como o presencial"],
         ["Alto impacto", "Mais de 1,5 milhão de boletins em 7 anos; o pedido LAI vai atualizar o número"],
     ])
     return secao("01", "software", "O software: Delegacia Virtual da PCMG", corpo)

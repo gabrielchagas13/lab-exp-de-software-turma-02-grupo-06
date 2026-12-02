@@ -142,5 +142,5 @@ Primeira leitura: a Delegacia Virtual é rápida mas pouco acessível. As págin
 ## 11. Reaproveitamento dos labs anteriores
 - Lab01: coleta automatizada e Kanban no GitHub Projects.
 - Lab02: desenho com tratamentos (mobile × desktop; estudo com pessoas).
-- Lab03: DORA para a operação (MTBF, MTTR, disponibilidade).
+- Lab03: ideia de métricas de operação (disponibilidade, MTBF/MTTR). Com a coleta contínua retirada, ficou só a checagem de disponibilidade do piloto (8 checagens, todas HTTP 200); MTBF/MTTR não são estimáveis sem falhas observadas.
 - Lab04: escolha do teste, simulação de poder para definir o nº de repetições, dashboard estilo Power BI.

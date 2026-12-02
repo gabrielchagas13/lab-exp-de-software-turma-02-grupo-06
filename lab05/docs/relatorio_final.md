@@ -74,6 +74,10 @@ As CVEs são de XSS (por exemplo, CVE-2020-11022/11023 no jQuery < 3.5 e CVE-202
 - Com ~225 mil registros/ano e 70% deles pelo celular em 4G, o resultado é **≈ 590 horas/ano só esperando as telas aparecerem**. Nos 18 cenários (50–90% no celular, 4G/3G, 4 a 8 telas), a faixa vai de **469 a 2.484 h/ano**. Se todos usassem computador, seriam 172 a 298 h.
 - **≈ 800 mil pessoas com deficiência visual em MG.** É uma estimativa: aplicamos à população mineira a taxa nacional do Censo 2022, de 7,9 mi em 203,1 mi (3,9%). Para essas pessoas, as barreiras da RQ1 pesam mais do que o tempo de carregamento.
 
+### Disponibilidade (complementar)
+- No piloto de 17/11/2026, as 8 checagens (5 páginas, em 2 horários) responderam HTTP 200. As páginas da DV responderam em 0,07 a 0,51 s, e as do mg.gov.br em 0,5 a 2,3 s.
+- Como não houve falha observada, **MTBF e MTTR não são estimáveis**. A coleta contínua a cada 15 min foi retirada do plano porque exigia uma máquina ligada por semanas. Com 8 checagens, só dá para dizer que o sistema estava no ar, não quão disponível ele é.
+
 ## 5. Classificação da pesquisa (7 categorias, versão final)
 | Categoria | Classificação | Justificativa |
 |---|---|---|
@@ -85,20 +89,38 @@ As CVEs são de XSS (por exemplo, CVE-2020-11022/11023 no jQuery < 3.5 e CVE-202
 | Controle | Quase-experimental | O perfil (celular 4G/3G × computador) foi manipulado e pareado por tela, mas o servidor não foi controlado; a pandemia funciona como série temporal interrompida |
 | Nível de evidência | Moderado | Efeitos grandes e consistentes em 5/5 telas, mas sem aleatorização, com poucas telas e com impacto estimado por cenários |
 
-## 6. Recomendações
+## 6. Conceitos aplicados e reaproveitamento
+**Conceitos da disciplina teórica**
+- **GQM:** objetivo no template de Basili, com 5 perguntas e as métricas M1 a M14 (`docs/proposta_s01.md` §3).
+- **Entidades e atributos:** o produto é o sistema em produção. Os atributos são externos (LCP, acessibilidade, segurança). As medidas são diretas (LCP, peso, CVEs) ou derivadas (M13: horas de espera = registros × telas × LCP).
+- **Escalas:** as notas do Lighthouse são ordinais, então usamos mediana, IQR e testes não paramétricos. LCP, peso e contagens são de razão, então a razão entre medianas é permitida.
+- **ISO/IEC 25010:** avaliamos acessibilidade (usabilidade), eficiência de desempenho e segurança.
+- **Armadilhas de medição:** a nota do Lighthouse pode ser "jogada" (Goodhart/Campbell). Um site pode subir a nota sem ficar utilizável, por isso olhamos as violações concretas e não só a nota. Também evitamos a falácia de McNamara: o que não foi medido (o teste manual com leitor de tela e o uso real pela LAI) aparece como limitação, e não como ausência de problema.
+- **Planejamento, análise e validade:** hipóteses H1 a H4, design pareado por tela, Wilcoxon unilateral, δ de Cliff e r, correção de Holm, 7 categorias e ameaças dos 4 tipos.
+
+**Reaproveitado dos labs anteriores**
+| Lab | O que foi reaproveitado | O que é novo no Lab05 |
+|---|---|---|
+| Lab01 | Coleta automatizada em script e Kanban no GitHub Projects | Coleta de um sistema em produção (Lighthouse, cabeçalhos, TLS), com limite de 1 req/s |
+| Lab02 | Desenho com tratamentos (aqui: celular 4G/3G × computador) | Pareamento por tela e perfis de rede simulados |
+| Lab03 | Ideia de métricas de operação (disponibilidade, MTBF/MTTR) | Só a checagem de disponibilidade: sem falhas, MTBF/MTTR não estimáveis |
+| Lab04 | Escolha do teste, simulação de poder (n de rodadas) e dashboard | Impacto em horas de espera com análise de sensibilidade |
+
+## 7. Recomendações
 1. **Acessibilidade (custo baixo):** declarar `lang="pt-BR"`, dar texto alternativo às imagens, dar nome aos links e remover `tabindex` positivo. São correções de uma linha que atingem ≈ 800 mil mineiros com deficiência visual.
 2. **Segurança:** atualizar jQuery (≥ 3.5), jQuery UI (≥ 1.13.2) e Bootstrap (≥ 4.3.1); adicionar CSP, X-Frame-Options e X-Content-Type-Options; desativar TLS 1.0/1.1 e ativar TLS 1.3.
 3. **Desempenho:** reduzir o peso das páginas do mg.gov.br (~2 MB) que levam à DV, ou linkar direto para a DV nos canais de busca.
 
-## 7. Ameaças à validade e limitações
+## 8. Ameaças à validade e limitações
 As ameaças completas, com as mitigações, estão em `docs/proposta_s01.md` §6. As principais:
 - **Conclusão:** as 5 rodadas da mesma tela não são independentes. Por isso reportamos também 5/5 telas na direção da hipótese.
 - **Interna:** o throttling simulado iguala a rede, mas o servidor pode ter variado. Todas as rodadas foram em 25/11/2026.
 - **Construto:** LCP não é igual à experiência completa; a nota do axe é parcial; a segurança foi avaliada só de forma passiva; SEJUSP não é o mesmo que uso da DV.
 - **Externa:** só as telas públicas (até a identificação), só MG, uma janela curta e aparelho emulado (moto G Power).
+- **O que não é possível afirmar:** que a DV é inacessível para todo usuário de leitor de tela (o teste automático é parcial); que alguém explorou as CVEs; quanto tempo os cidadãos realmente esperam (a fração de acessos pelo celular e a rede deles são desconhecidas, por isso usamos cenários); que o resultado vale para outras delegacias virtuais ou para o formulário depois da identificação; qual é a disponibilidade de longo prazo do sistema.
 - **Limitações não resolvidas:** o teste manual de acessibilidade e a resposta da LAI estão pendentes; a fração de acessos pelo celular é desconhecida (por isso usamos cenários); a taxa de deficiência visual é nacional, aplicada a MG.
 
-## 8. Conclusão
+## 9. Conclusão
 A Delegacia Virtual **carrega rápido, mas não é acessível nem está atualizada em segurança**. As telas dela ficam perto de 2 s no celular 4G. O caminho até ela, pelo portal mg.gov.br, é o trecho lento, passando de 6 s no 4G e de 10 s no 3G. Todas as telas da DV têm barreiras WCAG que afetam diretamente quem usa leitor de tela, e o sistema carrega bibliotecas JS com 10 CVEs públicas, sem CSP e aceitando TLS 1.0. Pelo volume de uso, cerca de 225 mil registros por ano e cerca de 800 mil potenciais usuários com deficiência visual em MG, essas correções baratas têm alto retorno.
 
 ## Fontes
