@@ -5,3 +5,5 @@ plotly
 requests
 pytest
 playwright>=1.40
+streamlit>=1.40
+kaleido
