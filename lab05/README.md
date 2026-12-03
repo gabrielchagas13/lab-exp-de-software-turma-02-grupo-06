@@ -68,8 +68,8 @@ Papéis: **Gabriel Chagas** (A: planejamento, método e dashboard), **Marcus Vin
 | Proposta com as RQ1–RQ5, GQM, hipóteses e 7 categorias (1ª versão) | Gabriel Chagas | `docs/proposta_s01.md` | ✅ Pronto |
 | Série mensal da SEJUSP: pandemia, sazonalidade, RMBH × interior (RQ4) | Gabriel Chagas | `analise/sejusp.py` | ✅ Pronto |
 | Dashboard com as seções de todas as RQs | Gabriel Chagas | `dashboard/gerar.py` → `dashboard/index.html` | ✅ Pronto |
-| Protocolar o pedido LAI | Marcus Vinicius | `docs/pedido_lai.md`, `docs/protocolo_lai.md` | ✅ Protocolado em 17/11/2026 (nº 1510.000360/2026-61); prazo 07/12 |
-| Teste manual com teclado e VoiceOver (RQ1) | Gabriel Chagas | `data/acessibilidade/checklist.csv` + `analise/checklist_wcag.py` | 🟨 Checklist (4 telas × 14 critérios) e script prontos; falta o teste manual |
+| Protocolar o pedido LAI | Marcus Vinicius | `docs/pedido_lai.md`, `docs/protocolo_lai.md` | ✅ Protocolado em 17/11/2026 (nº 1510.000360/2026-61); **sem resposta até 02/12/2026**, prazo 09/12 |
+| Verificação de teclado, foco e zoom (RQ1) — issue #89 | Gabriel Chagas | `coleta/teclado.py`, `data/acessibilidade/checklist.csv`, `analise/checklist_wcag.py` | ✅ Automática em 4 telas × 14 critérios. **VoiceOver ficou fora do escopo** e está declarado como limitação no relatório |
 | Mapear as telas do fluxo "perda de documento" até a revisão (sem enviar) | Marcus Vinicius | `coleta/mapa_fluxo.py`, `docs/fluxo_perda_documento.md`, `config.json` | ✅ Pronto (3 de 5 telas medíveis por GET; as 2 seguintes exigem dados pessoais) |
 | Lighthouse com 4G/3G e 5 rodadas por tela (RQ1, RQ2) | Marcus Vinicius | `coleta/lighthouse.py` | ✅ Pronto |
 | Coleta de segurança: cabeçalhos HTTP, TLS, bibliotecas JS (RQ3) | Marcus Vinicius | `coleta/seguranca.py` | ✅ Pronto |
@@ -83,17 +83,23 @@ Papéis: **Gabriel Chagas** (A: planejamento, método e dashboard), **Marcus Vin
 | Tarefa | Responsável | Código / artefato | Status |
 |---|---|---|---|
 | 7 categorias revisadas, conclusões e limitações | Gabriel Chagas | `docs/relatorio_final.md` | ✅ Pronto (atualizar RQ1 após o teste manual) |
-| Resposta da LAI na série de demanda (se chegar) | Gabriel Chagas | `analise/lai.py` | ⏳ Aguardando resposta da LAI |
+| Resposta da LAI na série de demanda (se chegar) | Gabriel Chagas | `analise/lai.py` | ❌ Não realizada: pedido sem resposta até a entrega (registrado como limitação) |
 | Dashboard final (preencher as seções "em construção") | Gabriel Chagas | `dashboard/gerar.py` | ✅ Pronto (RQ1 manual e LAI como pendentes) |
 | Rodada final de coleta e pipeline de um comando | Marcus Vinicius | `run_all.sh` | ✅ Pronto |
 | Análise de segurança (RQ3) e testes automatizados | Marcus Vinicius | `analise/seguranca.py`, `tests/` | ✅ Pronto |
 | Impacto: horas de espera/ano e população com deficiência (RQ5) + sensibilidade | Guilherme Lana | `analise/impacto.py` | ✅ Pronto |
 | Roteiro da apresentação de 10 min | Todo o grupo | `docs/roteiro_apresentacao.md` | ✅ Pronto |
+| Relatório final no formato do template da disciplina | Todo o grupo | `docs/relatorio_final.md` + `docs/img/` | ✅ Pronto |
+| Dashboard interativo (Streamlit) | Marcus Vinicius | `dashboard/app.py` | ✅ Pronto |
 
-### Dashboard
+### Dashboards
+São dois, com o mesmo conteúdo e públicos diferentes:
+
 ```bash
-python -m dashboard.gerar   # gera dashboard/index.html a partir de data/
-./run_all.sh --sem-coleta  # valida, testa, reanalisa e regera o dashboard
+python -m dashboard.gerar       # estático -> dashboard/index.html (entrega e publicação)
+streamlit run dashboard/app.py  # interativo: filtros, download dos dados e calculadora de impacto
+./run_all.sh --sem-coleta       # valida, testa, reanalisa e regera o dashboard estático
+python docs/figuras.py          # exporta as figuras do relatório para docs/img/
 ```
 
 Relatório: [docs/relatorio_final.md](docs/relatorio_final.md) · Roteiro: [docs/roteiro_apresentacao.md](docs/roteiro_apresentacao.md)
